@@ -1,0 +1,19 @@
+{
+  "name": "whatsapp-cleanup",
+  "version": "1.0.0",
+  "description": "Delete WhatsApp chats from unsaved contacts",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dry-run": "DRY_RUN=true node index.js",
+    "watch": "node watch.js",
+    "archive-promo": "node archive-promo.js",
+    "archive-promo:dry": "DRY_RUN=true node archive-promo.js",
+    "logout": "node logout.js"
+  },
+  "dependencies": {
+    "whatsapp-web.js": "^1.26.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
